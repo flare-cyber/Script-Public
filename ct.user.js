@@ -2,8 +2,7 @@
 // @name         CT Right Hand
 // @namespace    hardy.ct.helper
 // @version      3.1.6
-// @description  Christmas Town Helper : Highlights Items, Chests, NPCs, Games Cheat, Extended View, Joystick and Chest Decoder
-// @author       Hardy [2131687], zstorm [2268511]
+// @description  Changed CT Helper
 // @match        https://www.torn.com/christmas_town.php*
 // @grant        GM_addStyle
 // @grant        unsafeWindow
@@ -16,8 +15,6 @@
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=torn.com
 // @license      MIT
 
-// @downloadURL https://update.greasyfork.org/scripts/559603/Christmas%20Town%20Helper%20%2B.user.js
-// @updateURL https://update.greasyfork.org/scripts/559603/Christmas%20Town%20Helper%20%2B.meta.js
 // ==/UserScript==
 (function () {
     'use strict';    

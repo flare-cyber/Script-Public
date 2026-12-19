@@ -1,7 +1,6 @@
 // ==UserScript==
 // @name         CT Right Hand
-// @namespace    hardy.ct.helper
-// @version      3.1.6
+// @version      1.0
 // @description  Changed CT Helper
 // @match        https://www.torn.com/christmas_town.php*
 // @grant        GM_addStyle

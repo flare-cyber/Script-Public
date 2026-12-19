@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Christmas Town Helper +
+// @name         CT Right Hand
 // @namespace    hardy.ct.helper
 // @version      3.1.5
 // @description  Christmas Town Helper : Highlights Items, Chests, NPCs, Games Cheat, Extended View, Joystick and Chest Decoder
